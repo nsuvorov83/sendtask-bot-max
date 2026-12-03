@@ -23,8 +23,8 @@
 
 ```
 MAX (пользователь)  →  MAX Webhooks  →  Caddy (TLS, :443)  →  Flask (бот, :8080)  →  SMTP Yandex  →  почта
-                                                     ↑                                        │
-                                                     └──────── MAX Bot API (ответы) ───────────┘
+        ▲                                                                    │
+        └─────────────────── MAX Bot API (ответы) ───────────────────────────┘
 ```
 
 1. Бот при старте сам подписывается на вебхуки MAX: `POST /subscriptions` с `update_types: ["message_created"]`.
