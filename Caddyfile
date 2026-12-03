@@ -1,0 +1,6 @@
+# Замените на ваш хост (A-запись которого указывает на IP сервера).
+# Хост здесь должен совпадать с хостом в CFG_WEBHOOK_URL, иначе Let's Encrypt выдаст сертификат не для того домена.
+example.com {
+    reverse_proxy /webhook* sendtask-bot-max:8080
+    reverse_proxy /health* sendtask-bot-max:8080
+}
