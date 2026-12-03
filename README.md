@@ -18,6 +18,7 @@
 - [Диагностика](#диагностика)
 - [Безопасность](#безопасность)
 - [Ссылки](#ссылки)
+- [Лицензия](#лицензия)
 
 ## Как это работает
 
@@ -103,6 +104,7 @@ sendtask-bot-max/
 ├── docker-compose.yml        # sendtask-bot-max (8080, internal) + caddy (80/443)
 ├── Caddyfile                 # хост → reverse_proxy /webhook и /health на бота
 ├── AGENTS.md                 # промпт для ИИ-агента: поднимет бота, задав нужные вопросы
+├── LICENSE                   # MIT
 ├── .env_example              # шаблон конфигурации
 └── README.md
 ```
@@ -225,3 +227,7 @@ ssh -R 80:localhost:8080 nokey@localhost.run   # туннель → URL вида
 - Регистрация бота и профиль самозанятого: [dev.max.ru/docs/maxbusiness/connection](https://dev.max.ru/docs/maxbusiness/connection)
 - Caddy: [caddyserver.com/docs](https://caddyserver.com/docs/)
 - sslip.io: [sslip.io](https://sslip.io/)
+
+## Лицензия
+
+Проект распространяется под лицензией [MIT](LICENSE) — использование, модификация и коммерческое использование разрешены при сохранении уведомления об авторских правах.
